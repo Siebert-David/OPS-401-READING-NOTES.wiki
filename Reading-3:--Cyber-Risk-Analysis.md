@@ -30,7 +30,7 @@ Reading
    - **Risk Monitoring and Review**: Continuously monitor and review the effectiveness of implemented risk mitigation measures. Regularly assess the system, monitor for new threats or vulnerabilities, review security controls, and update the risk management approach based on changes in the risk landscape or emerging risks.
 
 These stages form a continuous cycle as risk management is an ongoing process that requires regular assessment, mitigation, and monitoring to adapt to evolving threats and maintain a secure environment.
-```
+
 
 Additional Resources
 The below resources are not a part of this reading assignment but will enrich your understanding of the topic.
