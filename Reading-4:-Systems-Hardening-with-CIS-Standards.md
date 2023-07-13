@@ -4,7 +4,7 @@ David Siebert
 
 # Readings: Systems Hardening with CIS Standards
 
-Reading
+## Reading
 [CIS Benchmarks](https://www.ibm.com/cloud/learn/cis-benchmarks)
 
 - What are three benefits of following CIS Benchmarks?
@@ -19,8 +19,8 @@ The seven core categories of CIS Benchmarks are Operating Systems, Network Devic
 
 Applying CIS Benchmarks can fast-track an organization's compliance by providing a comprehensive framework of security best practices, aligning with industry standards and regulations. It helps reduce the time and effort required to develop security configurations, ensuring a consistent and auditable security posture across systems. This can lead to quicker compliance assessments, reduced vulnerabilities, and enhanced protection against cyber threats.
 
-Additional Resources
-The below resources are not a part of this reading assignment but will enrich your understanding of the topic.
+### Additional Resources
+
 
 Bookmark and Review
 [Center for Internet Security (CIS)](https://www.cisecurity.org/)
