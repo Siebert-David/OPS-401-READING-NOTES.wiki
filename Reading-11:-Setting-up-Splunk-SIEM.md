@@ -1,7 +1,7 @@
 David Siebert
 23JUL2023
 
-As a student in cyber security, I am aware of the tools a novice has access to that may impress havoc upon a corporation. The use of AI as a tool for mayhem/foolishness/thievery will certainly continue/increase as AI capability is discovered by the average tech using population. As open-source AI models are available to the general public ( as they should be for innovation ) we will continue to see more sophisticated attacks prompted by criminals and the curious.   
+As a student in cyber security, I am aware of the tools a novice has access to that may impress havoc upon a corporation/soc. The use of AI as a tool for mayhem/foolishness/thievery will certainly continue/increase as AI capability is discovered by the average tech using population. As open-source AI models are available to the general public (as they should be for innovation) we will continue to see more sophisticated attacks prompted by criminals and the curious.   
 
 # Reading
 [Is Cybersecurity Automation the Future?](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/#4cd22ea4589c)
