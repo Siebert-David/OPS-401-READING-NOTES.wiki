@@ -29,6 +29,7 @@ David Siebert
 
 ### Bookmark and Review
 [A Conversation About REST API](https://gist.github.com/brookr/5977550)
+
 [Operationalize Ransomware Detections Quickly and Easily with Splunk](https://www.splunk.com/en_us/blog/industries/operationalize-ransomware-detections-quickly-and-easily-with-splunk.html)
 
 
