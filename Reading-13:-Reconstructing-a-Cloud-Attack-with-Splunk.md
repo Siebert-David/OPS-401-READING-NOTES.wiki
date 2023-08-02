@@ -1,4 +1,5 @@
-David Siebert 
+David Siebert
+ 
 26JUL2023 
 
 # Readings: Reconstructing a Cloud Attack with Splunk
