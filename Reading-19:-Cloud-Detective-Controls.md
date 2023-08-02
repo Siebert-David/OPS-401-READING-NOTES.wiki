@@ -34,6 +34,11 @@ Threat intelligence feeds: Accesses external sources of known malicious entities
 
 
 References
+
 https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html 
+
+
 https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_concepts.html
+
+
 https://docs.aws.amazon.com/guardduty/latest/ug/security.html
