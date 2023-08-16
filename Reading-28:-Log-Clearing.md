@@ -9,9 +9,9 @@ David Siebert
 ## Reading
 [Log Tampering 101](https://resources.infosecinstitute.com/topic/ethical-hacking-log-tampering-101/)
 
-### Explain some specifics of why a hacker might want to clear log files to a family member. Do not use the example from the article.
+### Explain some specifics of why a hacker might want to clear log files to a family member.
 
-- Imagine you have a diary where you write down everything you do every day. Now, let's say you did something you weren't supposed to, and you don't want anyone to know about it. If you tear out or erase the page from your diary where you wrote about that thing, no one will be able to find out what you did. In a similar way, when someone tries to break into a computer or a system, they might do things that they shouldn't. These things get recorded in log files, just like your diary. If a hacker wants to hide what they did and not get caught, they might try to delete or erase those log files, so no one can see their actions. It's like tearing out the page from their diary where they wrote down the things they did.
+- Imagine you have a diary where you write down everything you do every day. Now, let's say you did something you weren't supposed to, and you don't want anyone to know about it. If you tear out or erase the page from your diary where you wrote about that thing, no one will be able to find out what you did. In a similar way, when someone tries to break into a computer or a system, they might do things that they shouldn't. These things get recorded in log files, just like your diary. If a hacker wants to hide what they did and not get caught, they might try to delete or erase those log files, so no one can see their actions. 
 
 ### What are three methods by which you can clear logs in a Windows system?
 
