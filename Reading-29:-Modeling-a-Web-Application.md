@@ -16,13 +16,13 @@ David Siebert
 
 ### What are the four questions that can help us organize threat modeling?
 
-- 1. What are we working on? Identify the subject of concern, whether it's a project, an application, or a system.
+- 1. _What are we working on_? Identify the subject of concern, whether it's a project, an application, or a system.
 
-- 2. What can go wrong? List potential threats and vulnerabilities that could impact the subject.
+- 2. _What can go wrong_? List potential threats and vulnerabilities that could impact the subject.
 
-- 3. What are we going to do about it? Plan countermeasures to prevent or address the identified threats.
+- 3. _What are we going to do about it_? Plan countermeasures to prevent or address the identified threats.
 
-- 4. Did we do a good job? Evaluate the effectiveness of the chosen countermeasures and the threat modeling process.
+- 4. _Did we do a good job_? Evaluate the effectiveness of the chosen countermeasures and the threat modeling process.
 
 ### You are the project lead for a new application. How would you explain the benefits of Threat Modeling to the rest of the team?
 
